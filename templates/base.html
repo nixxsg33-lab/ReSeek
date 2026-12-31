@@ -1,0 +1,157 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#F4F7FF">
+  <title>{% block title %}ReSeek · Lost & Found{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'reseek.css' %}?v=v1">
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <header class="site-header">
+    <div class="nav-wrap">
+      <div class="nav-brand-group">
+        <a class="brand" href="{% url 'home' %}" aria-label="ReSeek home">
+          <span class="brand-wordmark"><span class="brand-r">R</span><span class="brand-rest">eSeek</span></span>
+        </a>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link{% if request.resolver_match.url_name == 'home' %} is-active{% endif %}"
+           href="{% url 'home' %}"{% if request.resolver_match.url_name == 'home' %} aria-current="page"{% endif %}>Home</a>
+        {% if user.is_authenticated %}
+          <a class="nav-link{% if request.resolver_match.url_name == 'matches' %} is-active{% endif %}"
+             href="{% url 'matches' %}"{% if request.resolver_match.url_name == 'matches' %} aria-current="page"{% endif %}>Matches{% if unseen_match_count %}<span class="nav-count" aria-label="{{ unseen_match_count }} new matches">{{ unseen_match_count }}</span>{% endif %}</a>
+          <a class="nav-link{% if request.resolver_match.url_name == 'chats' %} is-active{% endif %}"
+             href="{% url 'chats' %}"{% if request.resolver_match.url_name == 'chats' %} aria-current="page"{% endif %}>Chats{% if unread_chat_count %}<span class="nav-count" aria-label="{{ unread_chat_count }} unread chats">{{ unread_chat_count }}</span>{% endif %}</a>
+          <a class="nav-link{% if request.resolver_match.url_name == 'dashboard' %} is-active{% endif %}"
+             href="{% url 'dashboard' %}"{% if request.resolver_match.url_name == 'dashboard' %} aria-current="page"{% endif %}>Dashboard</a>
+          {% if user.is_staff %}
+            <a class="nav-link{% if request.resolver_match.url_name == 'admin_dashboard' %} is-active{% endif %}"
+               href="{% url 'admin_dashboard' %}"{% if request.resolver_match.url_name == 'admin_dashboard' %} aria-current="page"{% endif %}>Admin overview</a>
+          {% endif %}
+        {% else %}
+          <a class="nav-link{% if request.resolver_match.url_name == 'login' %} is-active{% endif %}"
+             href="{% url 'login' %}"{% if request.resolver_match.url_name == 'login' %} aria-current="page"{% endif %}>Sign in</a>
+          <a class="nav-link nav-cta{% if request.resolver_match.url_name == 'register' %} is-active{% endif %}"
+             href="{% url 'register' %}"{% if request.resolver_match.url_name == 'register' %} aria-current="page"{% endif %}>Create account</a>
+        {% endif %}
+      </nav>
+      {% if user.is_authenticated %}
+        <div class="nav-actions">
+          <a class="nav-icon-button" href="{% url 'notifications' %}"
+             aria-label="Notifications{% if unread_notification_count %}, {{ unread_notification_count }} unread{% endif %}">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>
+            </svg>
+            {% if unread_notification_count %}
+              <span class="nav-notification-count" aria-hidden="true">{{ unread_notification_count }}</span>
+            {% endif %}
+          </a>
+          <details class="account-menu">
+            <summary class="nav-icon-button" aria-label="Open account menu">
+              {% if current_profile and current_profile.photo %}
+                <img class="nav-profile-photo" src="{% url 'profile_photo' %}" alt="">
+              {% else %}
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                  <circle cx="12" cy="8" r="4"/>
+                  <path d="M4 21a8 8 0 0 1 16 0"/>
+                </svg>
+              {% endif %}
+            </summary>
+            <div class="account-menu-dropdown">
+              <a href="{% url 'user_profile' %}">User</a>
+              <a href="{% url 'account_settings' %}">Account</a>
+              <form method="post" action="{% url 'logout' %}" class="account-menu-logout">
+                {% csrf_token %}
+                <button type="submit">Sign out</button>
+              </form>
+            </div>
+          </details>
+        </div>
+      {% endif %}
+    </div>
+  </header>
+  {% if messages %}
+    <div class="flash-wrap">
+      {% for message in messages %}
+        <div class="flash {{ message.tags }}">{{ message }}</div>
+      {% endfor %}
+    </div>
+  {% endif %}
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand"><span>R</span>eSeek</span>
+      <span>Helping lost belongings find their way home.</span>
+      <nav class="footer-links" aria-label="Helpful information">
+        <a href="{% url 'safety' %}">Safety tips</a>
+        <a href="{% url 'disclaimer' %}">Disclaimer</a>
+      </nav>
+      <span class="footer-copyright">© 2026 ReSeek Team. All rights reserved.</span>
+    </div>
+  </footer>
+<script>
+  // Close open drop-down menus on a click outside them, or on Escape.
+  (function () {
+    const menus = 'header details[open], details.chat-actions-menu[open]';
+    document.addEventListener('click', (event) => {
+      document.querySelectorAll(menus).forEach((menu) => {
+        if (!menu.contains(event.target)) menu.removeAttribute('open');
+      });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        document.querySelectorAll(menus).forEach((menu) => menu.removeAttribute('open'));
+      }
+    });
+  })();
+</script>
+{% if user.is_authenticated %}
+<script>
+  // Keep the badges and chat counts up to date without reloading.
+  (function () {
+    let busy = false;
+    function badge(link, count, className) {
+      if (!link) return;
+      let span = link.querySelector('.' + className);
+      if (!count) { if (span) span.remove(); return; }
+      if (!span) {
+        span = document.createElement('span');
+        span.className = className;
+        link.appendChild(span);
+      }
+      span.textContent = count;
+    }
+    async function refresh() {
+      if (busy || document.hidden) return;
+      busy = true;
+      try {
+        const response = await fetch("{% url 'live_counts' %}", { cache: 'no-store', signal: AbortSignal.timeout(10000) });
+        if (!response.ok || response.redirected) return;
+        const data = await response.json();
+        badge(document.querySelector('header a[href$="chats/"]'), data.chats, 'nav-count');
+        badge(document.querySelector('header a[href$="matches/"]'), data.matches, 'nav-count');
+        badge(document.querySelector('header a[href$="notifications/"]'), data.notifications, 'nav-notification-count');
+        document.querySelectorAll('.chat-list-row[data-user-id]').forEach((row) => {
+          const count = data.rows[row.dataset.userId] || 0;
+          const span = row.querySelector('.chat-unread-count');
+          span.textContent = count;
+          span.classList.toggle('is-empty', !count);
+        });
+      } catch {
+        // Try again next time.
+      } finally {
+        busy = false;
+      }
+    }
+    setInterval(refresh, 10000);
+    setTimeout(refresh, 1500);
+    window.addEventListener('pageshow', refresh);
+    document.addEventListener('visibilitychange', refresh);
+  })();
+</script>
+{% endif %}
+</body>
+</html>

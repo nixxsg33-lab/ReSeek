@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}{{ title }} · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell narrow">
+  <a class="back-link" href="{% url 'conversation' match.pk %}">← Back to chat</a>
+  <section class="form-card chat-moderation-card">
+    <span class="eyebrow">HELP KEEP RESEEK SAFE</span>
+    <h1>{{ title }}</h1>
+    <p class="muted">This report is private and will be reviewed by the ReSeek team.</p>
+    <form method="post" class="site-form">
+      {% csrf_token %}
+      {% if action == 'report' %}
+        <label for="moderation-reason">Reason</label>
+        <textarea id="moderation-reason" name="reason" rows="5" maxlength="1000" required></textarea>
+      {% else %}
+        <p>Flag the conversation with {{ other_user.username }} as spam?</p>
+      {% endif %}
+      <button class="btn btn-primary" type="submit">{% if action == 'report' %}Submit report{% else %}Flag as spam{% endif %}</button>
+    </form>
+  </section>
+</section>
+{% endblock %}

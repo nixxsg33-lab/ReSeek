@@ -1,0 +1,672 @@
+{"level": 1, "name": {"en": "Andaman and Nicobar Islands"}, "parent": null}
+{"level": 1, "name": {"en": "Andhra Pradesh"}, "parent": null}
+{"level": 1, "name": {"en": "Arunachal Pradesh"}, "parent": null}
+{"level": 1, "name": {"en": "Assam"}, "parent": null}
+{"level": 1, "name": {"en": "Bihar"}, "parent": null}
+{"level": 1, "name": {"en": "Chandigarh"}, "parent": null}
+{"level": 1, "name": {"en": "Chhattisgarh"}, "parent": null}
+{"level": 1, "name": {"en": "Dadra and Nagar Haveli"}, "parent": null}
+{"level": 1, "name": {"en": "Daman and Diu"}, "parent": null}
+{"level": 1, "name": {"en": "Delhi"}, "parent": null}
+{"level": 1, "name": {"en": "Goa"}, "parent": null}
+{"level": 1, "name": {"en": "Gujarat"}, "parent": null}
+{"level": 1, "name": {"en": "Haryana"}, "parent": null}
+{"level": 1, "name": {"en": "Himachal Pradesh"}, "parent": null}
+{"level": 1, "name": {"en": "Jammu and Kashmir"}, "parent": null}
+{"level": 1, "name": {"en": "Jharkhand"}, "parent": null}
+{"level": 1, "name": {"en": "Karnataka"}, "parent": null}
+{"level": 1, "name": {"en": "Kerala"}, "parent": null}
+{"level": 1, "name": {"en": "Ladakh"}, "parent": null}
+{"level": 1, "name": {"en": "Lakshadweep"}, "parent": null}
+{"level": 1, "name": {"en": "Madhya Pradesh"}, "parent": null}
+{"level": 1, "name": {"en": "Maharashtra"}, "parent": null}
+{"level": 1, "name": {"en": "Manipur"}, "parent": null}
+{"level": 1, "name": {"en": "Meghalaya"}, "parent": null}
+{"level": 1, "name": {"en": "Mizoram"}, "parent": null}
+{"level": 1, "name": {"en": "Nagaland"}, "parent": null}
+{"level": 1, "name": {"en": "Odisha"}, "parent": null}
+{"level": 1, "name": {"en": "Puducherry"}, "parent": null}
+{"level": 1, "name": {"en": "Punjab"}, "parent": null}
+{"level": 1, "name": {"en": "Rajasthan"}, "parent": null}
+{"level": 1, "name": {"en": "Sikkim"}, "parent": null}
+{"level": 1, "name": {"en": "Tamil Nadu"}, "parent": null}
+{"level": 1, "name": {"en": "Telangana"}, "parent": null}
+{"level": 1, "name": {"en": "Tripura"}, "parent": null}
+{"level": 1, "name": {"en": "Uttar Pradesh"}, "parent": null}
+{"level": 1, "name": {"en": "Uttarakhand"}, "parent": null}
+{"level": 1, "name": {"en": "West Bengal"}, "parent": null}
+{"level": 2, "name": {"en": "Adilabad"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Agra"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Ahmadabad"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Ahmadnagar"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Aizawl"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Ajmer"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Akola"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Alappuzha"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Aligarh"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Alirajpur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Allahabad"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Almora"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Alwar"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Ambala"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Ambedkar Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Amravati"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Amreli"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Amritsar"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Anand"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Anantapur"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Anantnag"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Anjaw"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Anugul"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Anuppur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Araria"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Ariyalur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Arwal"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Ashoknagar"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Auraiya"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Aurangabad"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Ayodhya"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Azamgarh"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Badgam"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Bagalkot"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Bageshwar"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Baghpat"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Bahraich"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Baksa"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Balaghat"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Balangir"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Baleshwar"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Ballia"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Balrampur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Banas Kantha"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Banda"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Bandipore"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Bangalore"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Bangalore Rural"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Banka"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Bankura"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Banswara"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Bara Banki"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Baramula"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Baran"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Barddhaman"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Bareilly"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Bargarh"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Barmer"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Barnala"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Barpeta"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Barwani"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Bastar"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Basti"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Bathinda"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Bauda"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Begusarai"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Belgaum"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Bellary"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Betul"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Bhadrak"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Bhagalpur"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Bhandara"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Bharatpur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Bharuch"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Bhavnagar"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Bhilwara"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Bhind"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Bhiwani"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Bhojpur"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Bhopal"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Bid"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Bidar"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Bijapur"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Bijnor"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Bikaner"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Bilaspur"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Birbhum"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Bishnupur"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Bokaro"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Bongaigaon"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Budaun"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Bulandshahr"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Buldana"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Bundi"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Burhanpur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Buxar"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Cachar"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Central"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "Chamba"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Chamoli"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Champawat"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Champhai"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Chamrajnagar"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Chandauli"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Chandel"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Chandigarh"}, "parent": {"name": {"en": "Chandigarh"}}}
+{"level": 2, "name": {"en": "Chandrapur"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Changlang"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Chatra"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Chennai"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Chhatarpur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Chhindwara"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Chikkaballapura"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Chikmagalur"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Chirang"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Chitradurga"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Chitrakoot"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Chittaurgarh"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Chittoor"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Churachandpur"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Churu"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Coimbatore"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Cuddalore"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Cuttack"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Dadra & Nagar Haveli"}, "parent": {"name": {"en": "Dadra and Nagar Haveli"}}}
+{"level": 2, "name": {"en": "Dakshin Bastar Dantewada"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Dakshin Dinajpur"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Dakshina Kannada"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Daman"}, "parent": {"name": {"en": "Daman and Diu"}}}
+{"level": 2, "name": {"en": "Damoh"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Darbhanga"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Darjiling"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Darrang"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Datia"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Dausa"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Davanagere"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Debagarh"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Dehradun"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Deoghar"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Deoria"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Dewas"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Dhalai"}, "parent": {"name": {"en": "Tripura"}}}
+{"level": 2, "name": {"en": "Dhamtari"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Dhanbad"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Dhar"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Dharmapuri"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Dharwad"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Dhaulpur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Dhemaji"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Dhenkanal"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Dhubri"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Dhule"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Dibang Valley"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Dibrugarh"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Dima Hasao"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Dimapur"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Dindigul"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Dindori"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Diu"}, "parent": {"name": {"en": "Daman and Diu"}}}
+{"level": 2, "name": {"en": "Doda"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Dohad"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Dumka"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Dungarpur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Durg"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "East"}, "parent": {"name": {"en": "Sikkim"}}}
+{"level": 2, "name": {"en": "East Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "East Garo Hills"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "East Godavari"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "East Kameng"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "East Khasi Hills"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "East Nimar"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "East Siang"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Ernakulam"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Erode"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Etah"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Etawah"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Faridabad"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Faridkot"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Farrukhabad"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Fatehabad"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Fatehgarh Sahib"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Fatehpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Firozabad"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Firozpur"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Gadag"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Gadchiroli"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Gajapati"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Ganderbal"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Gandhinagar"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Ganganagar"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Ganjam"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Garhwa"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Garhwal"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Gautam Buddha Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Gaya"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Ghaziabad"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Ghazipur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Giridih"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Goalpara"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Godda"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Golaghat"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Gonda"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Gondiya"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Gopalganj"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Gorakhpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Gulbarga"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Gumla"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Guna"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Guntur"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Gurdaspur"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Gurugram"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Gwalior"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Hailakandi"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Hamirpur"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Hanumangarh"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Haora"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Harda"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Hardoi"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Hardwar"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Hassan"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Haveri"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Hazaribagh"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Hingoli"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Hisar"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Hoshangabad"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Hoshiarpur"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Hugli"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Hyderabad"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Idukki"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Imphal East"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Imphal West"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Indore"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Jabalpur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Jagatsinghapur"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Jaintia Hills"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "Jaipur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Jaisalmer"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Jajapur"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Jalandhar"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Jalaun"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Jalgaon"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Jalna"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Jalor"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Jalpaiguri"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Jammu"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Jamnagar"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Jamtara"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Jamui"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Janjgir-champa"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Jashpur"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Jaunpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Jehanabad"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Jhabua"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Jhajjar"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Jhalawar"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Jhansi"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Jharsuguda"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Jhunjhunun"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Jind"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Jodhpur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Jorhat"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Junagadh"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Jyotiba Phule Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Kabeerdham"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Kachchh"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Kaimur (bhabua)"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Kaithal"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Kalahandi"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Kamrup"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Kamrup Metropolitan"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Kancheepuram"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Kandhamal"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Kangra"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Kannauj"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Kanniyakumari"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Kannur"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Kanpur Dehat"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Kanpur Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Kansiram Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Kapurthala"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Karaikal"}, "parent": {"name": {"en": "Puducherry"}}}
+{"level": 2, "name": {"en": "Karauli"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Karbi Anglong"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Kargil"}, "parent": {"name": {"en": "Ladakh"}}}
+{"level": 2, "name": {"en": "Karimganj"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Karimnagar"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Karnal"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Karur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Kasaragod"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Kathua"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Katihar"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Katni"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Kaushambi"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Kendrapara"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Kendujhar"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Khagaria"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Khammam"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Kheda"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Kheri"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Khordha"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Khunti"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Kinnaur"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Kiphire"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Kishanganj"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Kishtwar"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Koch Bihar"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Kodagu"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Kodarma"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Kohima"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Kokrajhar"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Kolar"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Kolasib"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Kolhapur"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Kolkata"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Kollam"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Koppal"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Koraput"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Korba"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Koriya"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Kota"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Kottayam"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Kozhikode"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Krishna"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Krishnagiri"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Kulgam"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Kullu"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Kupwara"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Kurnool"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Kurukshetra"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Kurung Kumey"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Kushinagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Lahul & Spiti"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Lakhimpur"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Lakhisarai"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Lakshadweep"}, "parent": {"name": {"en": "Lakshadweep"}}}
+{"level": 2, "name": {"en": "Lalitpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Latehar"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Latur"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Lawangtlai"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Leh"}, "parent": {"name": {"en": "Ladakh"}}}
+{"level": 2, "name": {"en": "Lohardaga"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Lohit"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Longleng"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Lower Dibang Valley"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Lower Subansiri"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Lucknow"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Ludhiana"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Lunglei"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Madhepura"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Madhubani"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Madurai"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Mahamaya Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Maharajganj"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Mahasamund"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Mahbubnagar"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Mahe"}, "parent": {"name": {"en": "Puducherry"}}}
+{"level": 2, "name": {"en": "Mahendragarh"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Mahesana"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Mahoba"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Mainpuri"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Malappuram"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Maldah"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Malkangiri"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Mamit"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Mandi"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Mandla"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Mandsaur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Mandya"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Mansa"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Marigaon"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Mathura"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Mau"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Mayurbhanj"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Medak"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Meerut"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Mewat"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Mirzapur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Moga"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Mokokchung"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Mon"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Moradabad"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Morena"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Muktsar"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Mumbai"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Mumbai Suburban"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Munger"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Murshidabad"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Muzaffarnagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Muzaffarpur"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Mysore"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Nabarangapur"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Nadia"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Nagaon"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Nagappattinam"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Nagaur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Nagpur"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Nainital"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Nalanda"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Nalbari"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Nalgonda"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Namakkal"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Nanded"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Nandurbar"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Narayanpur"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Narmada"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Narsimhapur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Nashik"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Navsari"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Nawada"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Nayagarh"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Neemuch"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "New Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "Nicobar"}, "parent": {"name": {"en": "Andaman and Nicobar Islands"}}}
+{"level": 2, "name": {"en": "Nizamabad"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "North"}, "parent": {"name": {"en": "Sikkim"}}}
+{"level": 2, "name": {"en": "North & Middle Andaman"}, "parent": {"name": {"en": "Andaman and Nicobar Islands"}}}
+{"level": 2, "name": {"en": "North 24 Parganas"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "North Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "North East Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "North Goa"}, "parent": {"name": {"en": "Goa"}}}
+{"level": 2, "name": {"en": "North Tripura"}, "parent": {"name": {"en": "Tripura"}}}
+{"level": 2, "name": {"en": "North West Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "Nuapada"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Osmanabad"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Pakur"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Palakkad"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Palamu"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Pali"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Palwal"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Panch Mahals"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Panchkula"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Panipat"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Panna"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Papum Pare"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Parbhani"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Pashchim Champaran"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Pashchim Medinipur"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Pashchimi Singhbhum"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Patan"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Pathanamthitta"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Patiala"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Patna"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Perambalur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Peren"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Phek"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Pilibhit"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Pithoragarh"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Porbandar"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Prakasam"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Pratapgarh"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Puducherry"}, "parent": {"name": {"en": "Puducherry"}}}
+{"level": 2, "name": {"en": "Pudukkottai"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Pulwama"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Punch"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Pune"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Purba Champaran"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Purba Medinipur"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Purbi Singhbhum"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Puri"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Purnia"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Puruliya"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Rae Bareli"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Raichur"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Raigarh"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Raipur"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Raisen"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Rajgarh"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Rajkot"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Rajnandgaon"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Rajouri"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Rajsamand"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Ramanagara"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Ramanathapuram"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Ramban"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Ramgarh"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Rampur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Ranchi"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Rangareddy"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Ratlam"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Ratnagiri"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Rayagada"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Reasi"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Rewa"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Rewari"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Ri Bhoi"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "Rohtak"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Rohtas"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Rudraprayag"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Rupnagar"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Sabar Kantha"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Sagar"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Saharanpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Saharsa"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Sahibganj"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Sahibzada Ajit Singh Nagar"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Saiha"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Salem"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Samastipur"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Samba"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Sambalpur"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Sangli"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Sangrur"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Sant Kabir Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Sant Ravi Das Nagar(bhadohi)"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Saraikela-kharsawan"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Saran (chhapra)"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Satara"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Satna"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Sawai Madhopur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Sehore"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Senapati"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Seoni"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Serchhip"}, "parent": {"name": {"en": "Mizoram"}}}
+{"level": 2, "name": {"en": "Shahdol"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Shahid Bhagat Singh Nagar"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Shahjahanpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Shajapur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Sheikhpura"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Sheohar"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Sheopur"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Shimla"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Shimoga"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Shivpuri"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Shrawasti"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Shupiyan"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Siachen Glacier"}, "parent": {"name": {"en": "Ladakh"}}}
+{"level": 2, "name": {"en": "Siddharth Nagar"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Sidhi"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Sikar"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Simdega"}, "parent": {"name": {"en": "Jharkhand"}}}
+{"level": 2, "name": {"en": "Sindhudurg"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Singrauli"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Sirmaur"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Sirohi"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Sirsa"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Sitamarhi"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Sitapur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Sivaganga"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Sivasagar"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Siwan"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Solan"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Solapur"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Sonbhadra"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Sonipat"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Sonitpur"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "South"}, "parent": {"name": {"en": "Sikkim"}}}
+{"level": 2, "name": {"en": "South 24 Parganas"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "South Andaman"}, "parent": {"name": {"en": "Andaman and Nicobar Islands"}}}
+{"level": 2, "name": {"en": "South Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "South Garo Hills"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "South Goa"}, "parent": {"name": {"en": "Goa"}}}
+{"level": 2, "name": {"en": "South Tripura"}, "parent": {"name": {"en": "Tripura"}}}
+{"level": 2, "name": {"en": "South West Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "Sri Potti Sriramulu Nellore"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Srikakulam"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Srinagar"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Subarnapur"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Sultanpur"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Sundargarh"}, "parent": {"name": {"en": "Odisha"}}}
+{"level": 2, "name": {"en": "Supaul"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Surat"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Surendranagar"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Surguja"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Tamenglong"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Tapi"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Tarn Taran"}, "parent": {"name": {"en": "Punjab"}}}
+{"level": 2, "name": {"en": "Tawang"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Tehri Garhwal"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Thane"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Thanjavur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "The Dangs"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "The Nilgiris"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Theni"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Thiruvallur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Thiruvananthapuram"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Thiruvarur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Thoothukkudi"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Thoubal"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Thrissur"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "Tikamgarh"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Tinsukia"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Tirap"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Tiruchirappalli"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Tirunelveli"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Tiruppur"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Tiruvannamalai"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Tonk"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Tuensang"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Tumkur"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Udaipur"}, "parent": {"name": {"en": "Rajasthan"}}}
+{"level": 2, "name": {"en": "Udalguri"}, "parent": {"name": {"en": "Assam"}}}
+{"level": 2, "name": {"en": "Udham Singh Nagar"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Udhampur"}, "parent": {"name": {"en": "Jammu and Kashmir"}}}
+{"level": 2, "name": {"en": "Udupi"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Ujjain"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Ukhrul"}, "parent": {"name": {"en": "Manipur"}}}
+{"level": 2, "name": {"en": "Umaria"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Una"}, "parent": {"name": {"en": "Himachal Pradesh"}}}
+{"level": 2, "name": {"en": "Unnao"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Upper Siang"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Upper Subansiri"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "Uttar Bastar Kanker"}, "parent": {"name": {"en": "Chhattisgarh"}}}
+{"level": 2, "name": {"en": "Uttar Dinajpur"}, "parent": {"name": {"en": "West Bengal"}}}
+{"level": 2, "name": {"en": "Uttara Kannada"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Uttarkashi"}, "parent": {"name": {"en": "Uttarakhand"}}}
+{"level": 2, "name": {"en": "Vadodara"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Vaishali"}, "parent": {"name": {"en": "Bihar"}}}
+{"level": 2, "name": {"en": "Valsad"}, "parent": {"name": {"en": "Gujarat"}}}
+{"level": 2, "name": {"en": "Varanasi"}, "parent": {"name": {"en": "Uttar Pradesh"}}}
+{"level": 2, "name": {"en": "Vellore"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Vidisha"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "Viluppuram"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Virudunagar"}, "parent": {"name": {"en": "Tamil Nadu"}}}
+{"level": 2, "name": {"en": "Visakhapatnam"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Vizianagaram"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Warangal"}, "parent": {"name": {"en": "Telangana"}}}
+{"level": 2, "name": {"en": "Wardha"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Washim"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Wayanad"}, "parent": {"name": {"en": "Kerala"}}}
+{"level": 2, "name": {"en": "West"}, "parent": {"name": {"en": "Sikkim"}}}
+{"level": 2, "name": {"en": "West Delhi"}, "parent": {"name": {"en": "Delhi"}}}
+{"level": 2, "name": {"en": "West Garo Hills"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "West Godavari"}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "West Kameng"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "West Khasi Hills"}, "parent": {"name": {"en": "Meghalaya"}}}
+{"level": 2, "name": {"en": "West Nimar"}, "parent": {"name": {"en": "Madhya Pradesh"}}}
+{"level": 2, "name": {"en": "West Siang"}, "parent": {"name": {"en": "Arunachal Pradesh"}}}
+{"level": 2, "name": {"en": "West Tripura"}, "parent": {"name": {"en": "Tripura"}}}
+{"level": 2, "name": {"en": "Wokha"}, "parent": {"name": {"en": "Nagaland"}}}
+{"level": 2, "name": {"en": "Y.s.r."}, "parent": {"name": {"en": "Andhra Pradesh"}}}
+{"level": 2, "name": {"en": "Yadgir"}, "parent": {"name": {"en": "Karnataka"}}}
+{"level": 2, "name": {"en": "Yamunanagar"}, "parent": {"name": {"en": "Haryana"}}}
+{"level": 2, "name": {"en": "Yanam"}, "parent": {"name": {"en": "Puducherry"}}}
+{"level": 2, "name": {"en": "Yavatmal"}, "parent": {"name": {"en": "Maharashtra"}}}
+{"level": 2, "name": {"en": "Zunheboto"}, "parent": {"name": {"en": "Nagaland"}}}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Chats · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell chats-shell">
+  <header class="page-heading">
+    <span class="eyebrow">PRIVATE CONVERSATIONS</span>
+    <h1>{{ user.username }}</h1>
+    <p>Talk privately with the other person to verify an item.</p>
+  </header>
+  <div class="content-panel chat-list">
+    {% for chat in chats %}
+      <a class="chat-list-row" data-user-id="{{ chat.other_user_id }}" href="{% url 'conversation' chat.match_id %}"
+         aria-label="Chat with {{ chat.username }} about {{ chat.item_names|join:', ' }}; {{ chat.unread_count }} unread messages">
+        {% if chat.other_photo %}
+          <img class="chat-list-avatar" src="{% url 'match_profile_photo' chat.match_id %}" alt="">
+        {% else %}
+          <span class="chat-list-avatar chat-list-avatar-empty" aria-hidden="true">
+            <svg focusable="false" viewBox="0 0 64 64">
+              <circle cx="32" cy="21" r="11"/>
+              <path d="M10 58c1-13 9-20 22-20s21 7 22 20"/>
+            </svg>
+          </span>
+        {% endif %}
+        <span class="chat-list-identity">
+          <strong>{{ chat.username }}</strong>
+          {% if chat.item_names %}<small>{{ chat.item_names|join:', ' }}</small>{% endif %}
+        </span>
+        <span class="chat-unread-count{% if not chat.unread_count %} is-empty{% endif %}"
+              aria-hidden="true">{{ chat.unread_count }}</span>
+      </a>
+    {% empty %}
+      <div class="empty-state compact">
+        <h2>No chats yet</h2>
+        <p>Chats appear here after the first message is sent.</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

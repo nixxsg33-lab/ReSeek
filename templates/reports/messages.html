@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block title %}Messages · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell">
+  <div class="dash-heading">
+    <div><span class="eyebrow">PRIVATE MATCH CHATS</span><h1>Messages</h1><p>Open a private chat with the other owner of a potential match.</p></div>
+    <a class="btn btn-light" href="{% url 'dashboard' %}">Back to dashboard</a>
+  </div>
+  <div class="content-panel messages-panel">
+    {% for match in matches %}
+      <article class="message-match-row">
+        <div>
+          <span class="tag possible">Possible match</span>
+          <h2>{{ match.item_name }}</h2>
+          {% if match.district %}<p>District: {{ match.district }}</p>{% endif %}
+          <small class="score-note">{% widthratio match.similarity_score 1 100 %}% similarity</small>
+        </div>
+        <a class="btn btn-primary btn-small" href="{% url 'conversation' match.id %}">Open chat</a>
+      </article>
+    {% empty %}
+      <div class="empty-state compact"><h3>No matches yet</h3><p>Your conversations will be available here when a potential match is found.</p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

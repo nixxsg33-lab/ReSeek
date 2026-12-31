@@ -1,0 +1,102 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Your profile · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell narrow profile-shell">
+  <header class="page-heading">
+    <span class="eyebrow">YOUR PROFILE</span>
+    <h1>Your <span class="gradient-highlight">ReSeek</span> profile</h1>
+    <p>Manage your photo and the details shown on your profile.</p>
+  </header>
+
+  <section class="form-card profile-card">
+    <div class="profile-summary">
+      {% if current_profile.photo %}
+        <label class="profile-avatar-select" for="{{ photo_form.photo.id_for_label }}" aria-label="Choose a profile photo">
+          <img class="profile-avatar" src="{% url 'profile_photo' %}" alt="Profile photo for {{ user.username }}">
+        </label>
+      {% else %}
+        <label class="profile-avatar-select" for="{{ photo_form.photo.id_for_label }}" aria-label="Choose a profile photo">
+          <span class="profile-avatar profile-avatar-empty">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 64 64">
+            <circle cx="32" cy="21" r="11"/>
+            <path d="M10 58c1-13 9-20 22-20s21 7 22 20"/>
+          </svg>
+          </span>
+        </label>
+      {% endif %}
+      <div>
+        <h2>{{ user.username }}</h2>
+        <p>{{ user.email }}</p>
+        <p><strong>Place:</strong> {{ current_profile.place|default:"Not set" }}</p>
+      </div>
+    </div>
+
+    <div class="profile-section">
+      <h2>Profile photo</h2>
+      <form method="post" enctype="multipart/form-data" class="profile-photo-form">
+        {% csrf_token %}
+        <input type="hidden" name="action" value="save_photo">
+        <div class="profile-photo-picker">
+          {{ photo_form.photo }}
+          <label class="profile-photo-trigger" for="{{ photo_form.photo.id_for_label }}">
+            {% if current_profile.photo %}
+              <span>Change photo</span>
+            {% else %}
+              <span>Add photo</span>
+            {% endif %}
+          </label>
+        </div>
+        {% for error in photo_form.photo.errors %}
+          <small class="field-error">{{ error }}</small>
+        {% endfor %}
+        <small class="help-text">Choose an image up to 2 MB, then save it.</small>
+        <small class="profile-crop-error" id="profile-photo-error" role="alert" hidden></small>
+        <button class="btn btn-primary" type="submit">Save photo</button>
+      </form>
+      {% if current_profile.photo %}
+        <form method="post" class="profile-remove-form">
+          {% csrf_token %}
+          <input type="hidden" name="action" value="remove_photo">
+          <button class="btn btn-light" type="submit">Remove photo</button>
+        </form>
+      {% endif %}
+    </div>
+
+    <div class="profile-section">
+      <h2>Place</h2>
+      <form method="post" class="site-form profile-place-form">
+        {% csrf_token %}
+        <input type="hidden" name="action" value="save_place">
+        <div class="field">
+          <label for="{{ place_form.place.id_for_label }}">City or town</label>
+          {{ place_form.place }}
+          {% for error in place_form.place.errors %}
+            <small class="field-error">{{ error }}</small>
+          {% endfor %}
+        </div>
+        <button class="btn btn-primary" type="submit">Save place</button>
+      </form>
+    </div>
+  </section>
+  <div class="profile-crop-dialog" id="profile-crop-dialog" hidden>
+    <div class="profile-crop-backdrop" data-crop-cancel></div>
+    <section class="profile-crop-panel" role="dialog" aria-modal="true" aria-labelledby="profile-crop-title">
+      <button type="button" class="profile-crop-close" data-crop-cancel aria-label="Cancel crop">×</button>
+      <h3 id="profile-crop-title">Crop profile photo</h3>
+      <p>Drag to position the photo, zoom, or rotate it.</p>
+      <canvas class="profile-crop-canvas" id="profile-crop-canvas" width="320" height="320" aria-label="Circular photo crop preview"></canvas>
+      <label class="profile-crop-zoom" for="profile-crop-zoom">Zoom
+        <input id="profile-crop-zoom" type="range" min="1" max="3" step="0.01" value="1">
+      </label>
+      <button type="button" class="btn btn-light" id="profile-crop-rotate">Rotate 90 degrees</button>
+      <p class="profile-crop-error" id="profile-crop-error" role="alert" hidden></p>
+      <div class="profile-crop-actions">
+        <button type="button" class="btn btn-light" data-crop-cancel>Cancel</button>
+        <button type="button" class="btn btn-primary" id="profile-crop-save">Save crop</button>
+      </div>
+    </section>
+  </div>
+</section>
+<script src="{% static 'profile-photo.js' %}" defer></script>
+{% endblock %}

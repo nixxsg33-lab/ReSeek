@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% block title %}Matches · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell matches-shell">
+  <header class="page-heading">
+    <span class="eyebrow">POSSIBLE CONNECTIONS</span>
+    <h1>Matches</h1>
+    <p>These are suggestions to help you verify a possible match.</p>
+  </header>
+  <form method="get" class="list-filters">
+    <strong class="list-filter-title">Filter</strong>
+    <label>
+      Item name
+      <input type="search" name="q" value="{{ search }}" placeholder="Search item name">
+    </label>
+    <label>
+      Sort
+      <select name="sort">
+        <option value="newest"{% if sort == 'newest' %} selected{% endif %}>Newest</option>
+        <option value="oldest"{% if sort == 'oldest' %} selected{% endif %}>Oldest</option>
+        <option value="score"{% if sort == 'score' %} selected{% endif %}>Highest score</option>
+      </select>
+    </label>
+    <button class="btn btn-primary btn-small" type="submit">Apply</button>
+    <a class="btn btn-light btn-small" href="{% url 'matches' %}">Clear</a>
+  </form>
+  {% if matches %}
+    <div class="match-grid">
+      {% for match in matches %}
+        <article class="match-card match-list-card">
+          <a class="match-card-link" href="{% url 'match_detail' match.id %}">
+            <div class="match-top">
+              <span class="tag possible">Possible match</span>
+              <strong>{% widthratio match.similarity_score 1 100 %}<small>%</small></strong>
+            </div>
+            <h2>{{ match.item_name }}</h2>
+            <p class="match-item-type">{{ match.item_type }}</p>
+            <p class="match-district">{% if match.district %}{{ match.district }}{% else %}District not provided{% endif %}</p>
+            <p class="match-date">Matched on {{ match.created_at|date:"j M Y" }}</p>
+          </a>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="content-panel empty-state">
+      <span>✧</span>
+      <h2>No matches yet</h2>
+      <p>When a valid possible match is found, it will appear here.</p>
+    </div>
+  {% endif %}
+</section>
+{% endblock %}

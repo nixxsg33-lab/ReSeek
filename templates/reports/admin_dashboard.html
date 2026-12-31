@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block title %}Admin overview · ReSeek{% endblock %}
+{% block content %}
+<section class="dashboard-shell">
+  <div class="dash-heading">
+    <div>
+      <span class="eyebrow">SITE ADMINISTRATION</span>
+      <h1>ReSeek overview</h1>
+      <p>High-level activity across the platform.</p>
+    </div>
+    <a class="btn btn-primary" href="/admin/">Open Django admin →</a>
+  </div>
+  <div class="stats-grid admin-stats-grid">
+    <article><span class="stat-icon">♙</span><strong>{{ summary.users }}</strong><small>Registered users</small></article>
+    <article><span class="stat-icon">▤</span><strong>{{ summary.reports }}</strong><small>Total reports</small></article>
+    <article><span class="stat-icon">↗</span><strong>{{ summary.lost }}</strong><small>Lost reports</small></article>
+    <article><span class="stat-icon">⌖</span><strong>{{ summary.found }}</strong><small>Found reports</small></article>
+    <article><span class="stat-icon">✧</span><strong>{{ summary.potential_matches }}</strong><small>Potential matches</small></article>
+    <article class="admin-pending-card">
+      <a class="admin-pending-main" href="{{ pending_user_reports_admin_url }}">
+        <span class="stat-icon" aria-hidden="true">⚑</span>
+        <strong>{{ summary.pending_user_reports }}</strong>
+        <small>Pending user reports</small>
+      </a>
+      <a class="admin-pending-flags" href="{{ pending_spam_flags_admin_url }}">
+        Spam flags ({{ summary.pending_spam_flags }}) →
+      </a>
+    </article>
+  </div>
+  <section class="content-panel admin-call-counts">
+    <h2>Gemini embedding call counts</h2>
+    <div class="stats-grid admin-call-count-grid">
+      <article><span class="stat-icon">↻</span><strong>{{ summary.gemini_calls_today }}</strong><small>Calls today</small></article>
+      <article><span class="stat-icon">Σ</span><strong>{{ summary.gemini_calls_total }}</strong><small>Total calls</small></article>
+    </div>
+  </section>
+</section>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}{{ title }} · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell narrow">
+  <a class="back-link" href="{% url 'conversation' match.pk %}">← Back to chat</a>
+  <section class="form-card chat-action-confirm">
+    <span class="eyebrow">PLEASE CONFIRM</span>
+    <h1>{{ title }}</h1>
+    <p>{{ confirmation_text }}</p>
+    <form method="post">
+      {% csrf_token %}
+      <input type="hidden" name="confirm" value="yes">
+      <button class="btn {% if action == 'block' %}btn-danger{% else %}btn-primary{% endif %}" type="submit">Confirm {{ title|lower }}</button>
+      <a class="btn btn-light" href="{% url 'conversation' match.pk %}">Cancel</a>
+    </form>
+  </section>
+</section>
+{% endblock %}

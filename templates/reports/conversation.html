@@ -1,0 +1,213 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Private chat · ReSeek{% endblock %}
+{% block body_class %}chat-page{% endblock %}
+{% block content %}
+<section class="page-shell chat-shell">
+  {% if requires_acknowledgement %}
+    <a class="back-link chat-caution-back" href="{% url 'chats' %}">← Back to Chats</a>
+    <div class="content-panel chat-caution">
+      <span class="eyebrow">A QUICK SAFETY CHECK</span>
+      <h1>Before you open this chat</h1>
+      <p>Take a moment to protect yourself and your personal information.</p>
+      <ul>
+        <li>Meet in a safe, public place.</li>
+        <li>Never send money or share OTPs, passwords, or banking details.</li>
+        <li>Check proof of ownership before handing over an item.</li>
+        <li>Report suspicious behaviour to the police.</li>
+      </ul>
+      <h2>{{ match.item_name }}{% if match.district %} · {{ match.district }}{% endif %}</h2>
+      {% if acknowledgement_error %}<p class="field-error">{{ acknowledgement_error }}</p>{% endif %}
+      <form method="post" action="{% url 'conversation' match.id %}">
+        {% csrf_token %}
+        <label class="chat-acknowledgement">
+          <input type="checkbox" name="understand" required>
+          I understand
+        </label>
+        <button class="btn btn-primary" type="submit">Continue to chat</button>
+      </form>
+    </div>
+  {% else %}
+    <section class="content-panel chat-panel">
+      <header class="chat-header">
+        <a class="chat-back-link" href="{% url 'chats' %}" aria-label="Back to chats">←</a>
+        <div class="chat-contact">
+          {% if other_profile and other_profile.photo %}
+            <img class="chat-contact-photo" src="{% url 'match_profile_photo' match.id %}" alt="{{ other_user.username }} profile photo">
+          {% else %}
+            <span class="chat-contact-photo chat-contact-photo-empty" aria-hidden="true">
+              <svg focusable="false" viewBox="0 0 64 64">
+                <circle cx="32" cy="21" r="11"/>
+                <path d="M10 58c1-13 9-20 22-20s21 7 22 20"/>
+              </svg>
+            </span>
+          {% endif %}
+          <span class="chat-contact-details">
+            <strong>{{ other_user.username }}</strong>
+            <small>{{ matched_item_names|join:', ' }}</small>
+          </span>
+        </div>
+        <details class="chat-actions-menu">
+          <summary aria-label="Chat options">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <circle cx="5" cy="12" r="1.5"></circle>
+              <circle cx="12" cy="12" r="1.5"></circle>
+              <circle cx="19" cy="12" r="1.5"></circle>
+            </svg>
+          </summary>
+          <div class="chat-actions-dropdown">
+            <a href="{% url 'chat_moderation' match.id 'spam' %}">Flag as spam</a>
+            <a href="{% url 'chat_moderation' match.id 'report' %}">Report user</a>
+            {% if has_blocked_other %}
+              <form method="post" action="{% url 'chat_moderation' match.id 'unblock' %}">
+                {% csrf_token %}
+                <button type="submit">Unblock</button>
+              </form>
+            {% else %}
+              <a href="{% url 'chat_moderation' match.id 'block' %}">Block</a>
+            {% endif %}
+            <a href="{% url 'chat_moderation' match.id 'delete' %}">Delete chat</a>
+          </div>
+        </details>
+      </header>
+
+      <p class="chat-safety-warning">Verify before returning. Never send money or share OTPs, passwords, or banking details.</p>
+      {% if is_blocked %}
+        <p class="chat-block-warning">Messaging is unavailable because one of you has blocked the other.</p>
+      {% endif %}
+
+      <div class="chat-pinned-bar" id="chat-pinned-bar" data-blocked="{{ is_blocked|yesno:'true,false' }}" role="region" aria-label="Pinned messages" {% if not pinned_messages %}hidden{% endif %}>
+        <strong>Pinned</strong>
+        <div class="chat-pinned-list" id="chat-pinned-list">
+          {% for message in pinned_messages %}
+            <div class="chat-pinned-item">
+              <button type="button" class="chat-pinned-quote" data-quote-target="{{ message.id }}">
+                {% if message.unsent %}Message unsent{% else %}{{ message.body|truncatechars:100 }}{% endif %}
+              </button>
+              <button type="button" class="chat-pinned-unpin" data-message-action="unpin" data-message-id="{{ message.id }}" aria-label="Unpin message">×</button>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <p class="chat-poll-status" id="chat-poll-status" role="status" hidden>
+          Couldn't refresh messages. Retrying...
+      </p>
+      <div class="chat-message-area">
+          <div class="chat-messages"
+               id="chat-messages"
+               aria-label="Conversation messages"
+               aria-live="polite"
+               data-last-message-id="{{ last_message_id }}"
+               data-change-cursor="{{ change_cursor }}"
+               data-current-user-id="{{ user.id }}"
+               data-other-username="{{ other_user.username }}"
+               data-blocked="{{ is_blocked|yesno:'true,false' }}"
+               data-messages-url="{% url 'chat_messages' match.id %}"
+               data-actions-url-prefix="{{ chat_message_action_prefix }}">
+            {% for group in message_groups %}
+              {% ifchanged group.day %}<div class="chat-date-divider" data-day="{{ group.day }}">{{ group.day_label }}</div>{% endifchanged %}
+              <div class="chat-message-group{% if group.sender_id == user.id %} mine{% else %} theirs{% endif %}"
+                   data-sender-id="{{ group.sender_id }}"
+                   data-day="{{ group.day }}">
+                {% for message in group.messages %}
+                  <div class="chat-message-entry"
+                       data-message-entry="{{ message.pk }}"
+                       data-sender-id="{{ message.sender_id }}"
+                       data-created-at="{{ message.created_at|date:'c' }}"
+                       data-unsent="{{ message.unsent_at|yesno:'true,false' }}">
+                    <div class="chat-message-action-row">
+                      <button type="button" class="chat-reply-button" data-message-action="reply" data-message-id="{{ message.pk }}" aria-label="Reply">
+                        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m9 10-4 4 4 4M5 14h9a5 5 0 0 0 0-10h-2"/></svg>
+                      </button>
+                      <details class="chat-message-menu">
+                        <summary aria-label="Message options">
+                          <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>
+                        </summary>
+                        <div class="chat-message-menu-dropdown">
+                          <button type="button" data-message-action="reply" data-message-id="{{ message.pk }}">Reply</button>
+                          <button type="button" class="chat-pin-action" data-message-action="{% if message.is_pinned %}unpin{% else %}pin{% endif %}" data-message-id="{{ message.pk }}">{% if message.is_pinned %}Unpin{% else %}Pin{% endif %}</button>
+                          <button type="button" data-message-action="delete_for_me" data-message-id="{{ message.pk }}">Delete for me</button>
+                          {% if message.sender_id == user.id %}
+                            <button type="button" data-message-action="unsend" data-message-id="{{ message.pk }}">Unsend</button>
+                          {% endif %}
+                        </div>
+                      </details>
+                    </div>
+                    {% if message.reply_to_id %}
+                      <button type="button" class="chat-message-quote" data-quote-target="{{ message.reply_to_id }}">
+                        <strong>{{ message.reply_sender }}</strong>
+                        <span>{{ message.reply_preview }}</span>
+                      </button>
+                    {% endif %}
+                    <p class="chat-bubble"
+                       id="chat-message-{{ message.pk }}"
+                       data-message-id="{{ message.pk }}">{% if message.unsent_at %}Message unsent{% else %}{{ message.body|linebreaksbr }}{% endif %}</p>
+                    <span class="chat-message-meta">
+                      <time class="chat-message-time" datetime="{{ message.created_at|date:'c' }}">
+                        {{ message.local_created_at|date:'g:i A' }}
+                      </time>
+                      {% if message.edited_at and not message.unsent_at %}<small class="chat-edited-label">Edited</small>{% endif %}
+                      {% if message.sender_id == user.id %}
+                        <span class="chat-message-ticks{% if message.read_at %} is-read{% endif %}"
+                              data-message-ticks="{{ message.pk }}"
+                              aria-label="{% if message.read_at %}Read{% else %}Sent{% endif %}">{% if message.read_at %}✓✓{% else %}✓{% endif %}</span>
+                      {% endif %}
+                    </span>
+                    {% if message.can_edit %}
+                      <button type="button" class="chat-edit-button" data-message-action="edit" data-message-id="{{ message.pk }}" aria-label="Edit message">
+                        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m4 16.5-.8 4.3 4.3-.8L20 7.5 16.5 4 4 16.5Zm10.8-10.8 3.5 3.5"/></svg>
+                      </button>
+                    {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            {% empty %}
+              <div class="chat-empty"><span>Start a conversation and ask questions that help verify the item.</span></div>
+            {% endfor %}
+          </div>
+          <button class="chat-scroll-latest"
+                  id="chat-scroll-latest"
+                  type="button"
+                  aria-label="Jump to newest message"
+                  hidden>
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <path d="M12 4v15m-6-6 6 6 6-6"/>
+            </svg>
+            <span class="chat-new-count" id="chat-new-count">0</span>
+          </button>
+      </div>
+
+      {% if not is_blocked %}
+        <form method="post" action="{% url 'send_message' match.id %}" class="chat-compose">
+          {% csrf_token %}
+          <div class="chat-reply-preview" id="chat-reply-preview" hidden>
+            <button type="button" class="chat-reply-preview-quote" id="chat-reply-preview-quote">
+              <strong id="chat-reply-preview-sender"></strong>
+              <span id="chat-reply-preview-body"></span>
+            </button>
+            <button type="button" class="chat-reply-cancel" id="chat-reply-cancel" aria-label="Cancel reply">×</button>
+          </div>
+          <input type="hidden" name="reply_to_id" id="chat-reply-to-id">
+          <label class="visually-hidden" for="chat-body">Your message</label>
+          <textarea id="chat-body" name="body" rows="1" maxlength="4000" required enterkeyhint="send" placeholder="Write a message..."></textarea>
+          <button class="chat-newline" type="button" aria-label="Insert a new line">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <path d="m9 10-4 4 4 4M5 14h9a5 5 0 0 0 0-10h-2"/>
+            </svg>
+          </button>
+          <button class="chat-send" type="submit" aria-label="Send message">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <path d="M3 11.5 21 3l-5.8 18-3.1-7.1L3 11.5Zm9.1 2.4L21 3"/>
+            </svg>
+          </button>
+        </form>
+        <p class="chat-send-error" id="chat-send-error" role="alert" hidden></p>
+      {% endif %}
+    </section>
+  {% endif %}
+</section>
+{% if not requires_acknowledgement %}
+  <script src="{% static 'chat.js' %}?v=v1" defer></script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Report an item · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell report-choice-shell">
+  <header class="report-choice-heading">
+    <h1>Let's get it back where it <span class="gradient-highlight">belongs</span></h1>
+    <p>Choose what happened. It only takes a few minutes.</p>
+  </header>
+  <div class="report-choice-grid">
+    <a class="report-choice-card" href="{% url 'create_report' %}?kind=lost">
+      <span class="report-choice-icon" aria-hidden="true">↗</span>
+      <h2>I Lost an Item</h2>
+      <p>Tell us what went missing and help us find a possible match.</p>
+    </a>
+    <a class="report-choice-card" href="{% url 'create_report' %}?kind=found">
+      <span class="report-choice-icon" aria-hidden="true">⌖</span>
+      <h2>I Found an Item</h2>
+      <p>Tell us what you found and help it get back to its owner.</p>
+    </a>
+  </div>
+  <ol class="report-steps">
+    <li>
+      <span class="report-step-number">01</span>
+      <h2>Report</h2>
+      <p>Share a few details about the item.</p>
+    </li>
+    <li>
+      <span class="report-step-number">02</span>
+      <h2>Match</h2>
+      <p>ReSeek suggests possible matching reports.</p>
+    </li>
+    <li>
+      <span class="report-step-number">03</span>
+      <h2>Verify and return</h2>
+      <p>Chat privately, check ownership, and arrange a safe return.</p>
+    </li>
+  </ol>
+</section>
+{% endblock %}

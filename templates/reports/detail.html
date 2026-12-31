@@ -1,0 +1,82 @@
+{% extends 'base.html' %}
+{% block title %}{{ report.item_name }} · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell">
+  <a class="back-link" href="{% url 'dashboard' %}">← Back to dashboard</a>
+  <div class="detail-card">
+    <div class="detail-heading">
+      <div>
+        <span class="tag {{ report.kind }}">{{ report.get_kind_display }} item</span>
+        <h1>{{ report.item_name }}</h1>
+        <p>{{ report.item_type }} · Reported on {{ report.created_at|date:'d M Y' }}</p>
+      </div>
+      <div class="detail-actions">
+        <span class="status-tag">{{ report.get_status_display }}</span>
+        {% if report.status == 'open' %}
+          <a class="btn btn-primary btn-small" href="{% url 'edit_report' report.pk %}">Edit</a>
+        {% endif %}
+      </div>
+    </div>
+    <div class="detail-grid">
+      <div>
+        <span class="eyebrow">DESCRIPTION</span>
+        <p>{{ report.description|linebreaksbr }}</p>
+      </div>
+      <div>
+        <span class="eyebrow">ITEM DETAILS</span>
+        <p>
+          {% if report.colour %}Colour: {{ report.colour }}<br>{% endif %}
+          {% if report.brand %}Brand: {{ report.brand }}<br>{% endif %}
+          {% if report.event_date %}
+            Event date: {{ report.event_date|date:'j M Y' }}{% if report.event_time %} at {{ report.event_time|time:'H:i' }}{% endif %}{% if report.date_is_approximate %} (approximate){% endif %}
+          {% else %}
+            Event date not provided
+          {% endif %}
+        </p>
+      </div>
+      {% if report.serial_number or report.unique_marks %}
+        <div>
+          <span class="eyebrow">PRIVATE DETAILS</span>
+          <p>
+            {% if report.serial_number %}Serial / IMEI: {{ report.serial_number }}<br>{% endif %}
+            {% if report.unique_marks %}Unique marks: {{ report.unique_marks|linebreaksbr }}{% endif %}
+          </p>
+        </div>
+      {% endif %}
+      <div>
+        <span class="eyebrow">LOCATION</span>
+        <p>
+          {{ report.area }}{% if report.landmark %}, near {{ report.landmark }}{% endif %}<br>
+          {{ report.city }}{% if report.district %}, {{ report.district }}{% endif %}<br>
+          {{ report.state }}, {{ report.country }}<br>
+          {{ report.additional_location_details }}
+        </p>
+      </div>
+      <div>
+        <span class="eyebrow">PHOTOS</span>
+        <div class="photo-list">
+          {% for photo in report.photos.all %}
+            <a href="{% url 'report_photo' photo.pk %}" target="_blank">View photo {{ forloop.counter }} ↗</a>
+          {% empty %}
+            <p>No photos attached.</p>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+    {% if report.status == 'open' %}
+      <form method="post" action="{% url 'close_report' report.pk %}" class="close-form">
+        {% csrf_token %}
+        <button class="btn btn-danger" type="submit">Close this report</button>
+      </form>
+    {% endif %}
+    <details class="delete-report" style="margin-top:16px">
+      <summary class="btn btn-danger" style="display:inline-block; list-style:none; cursor:pointer">Delete report</summary>
+      <form method="post" action="{% url 'delete_report' report.pk %}" style="margin-top:12px">
+        {% csrf_token %}
+        <p>This permanently deletes the report and its photos. It cannot be undone.</p>
+        <button class="btn btn-danger" type="submit">Yes, delete permanently</button>
+      </form>
+    </details>
+  </div>
+</section>
+{% endblock %}

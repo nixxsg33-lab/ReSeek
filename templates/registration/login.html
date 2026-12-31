@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %}Sign in · ReSeek{% endblock %}
+
+{% block content %}
+<style>
+  .auth-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+  }
+  .auth-layout > * { min-width: 0; }
+  @media (max-width: 800px) {
+    .auth-layout { grid-template-columns: 1fr; }
+  }
+</style>
+
+<section class="auth-layout">
+  <div class="auth-aside">
+    <span class="eyebrow">WELCOME BACK</span>
+    <h1>Good things<br><em>find their way.</em></h1>
+    <p>Sign in to manage your reports and view potential matches found by ReSeek.</p>
+    <div class="aside-mini"><span>✦</span> Your reports stay private</div>
+  </div>
+
+  <div class="auth-card">
+    <span class="eyebrow">YOUR RESEEK ACCOUNT</span>
+    <h2>Sign in</h2>
+    <p class="muted">Enter your account details to continue.</p>
+
+    <form method="post" class="site-form">
+      {% csrf_token %}
+      {% if form.errors %}
+        <div class="form-error">Username or password is incorrect. Please try again.</div>
+      {% endif %}
+
+      <label for="id_username">Username</label>
+      <input id="id_username" name="username" type="text" autocomplete="username" required autofocus>
+
+      <label for="id_password">Password</label>
+      <input id="id_password" name="password" type="password" autocomplete="current-password" required>
+
+      {% if next %}
+        <input type="hidden" name="next" value="{{ next }}">
+      {% endif %}
+
+      <button class="btn btn-primary full" type="submit">Sign in <span>→</span></button>
+    </form>
+
+    <p class="auth-switch"><a href="{% url 'password_reset' %}">Forgot password?</a></p>
+    <p class="auth-switch">New to ReSeek? <a href="{% url 'register' %}">Create an account</a></p>
+  </div>
+</section>
+{% endblock %}

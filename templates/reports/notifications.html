@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block title %}Notifications · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell">
+  <div class="dash-heading">
+    <div><span class="eyebrow">YOUR UPDATES</span><h1>Notifications</h1><p>Private updates about potential matches and messages.</p></div>
+    <a class="btn btn-light" href="{% url 'chats' %}">Back to Chats</a>
+  </div>
+  <div class="content-panel">
+    {% for item in notifications %}
+      <a class="notification-row{% if not item.read_at %} unread{% endif %}" href="{% url 'open_notification' item.id %}">
+        <span class="notification-label">{{ item.title }}</span>
+        <time datetime="{{ item.created_at|date:'c' }}">{{ item.created_at|date:'g:i A' }}</time>
+      </a>
+    {% empty %}
+      <div class="empty-state compact"><h3>No notifications yet</h3><p>Updates about potential matches and new messages will appear here.</p></div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

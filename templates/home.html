@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}ReSeek · Lost and Found{% endblock %}
+{% block content %}
+<section class="home-grid">
+  <div class="home-copy home-copy-left">
+    <h1>Lost it? <span class="gradient-highlight">Don't lose hope.</span></h1>
+    <p>ReSeek compares lost and found reports to suggest possible matches.</p>
+  </div>
+
+  <a class="home-report-card" href="{% url 'report_choice' %}">
+    <span class="home-report-copy">
+      <strong>Report an Item</strong>
+      <span>Lost something or found something? Start here.</span>
+    </span>
+    <span class="home-report-decoration" aria-hidden="true"></span>
+  </a>
+
+  <div class="home-copy home-copy-right">
+    <h2>Found something? <span class="gradient-highlight">Be the reason someone smiles.</span></h2>
+    <ul class="home-benefits">
+      <li><span aria-hidden="true">✓</span>AI-assisted matching</li>
+      <li><span aria-hidden="true">✓</span>Private chat</li>
+      <li><span aria-hidden="true">✓</span>Safety checks</li>
+    </ul>
+  </div>
+</section>
+{% endblock %}

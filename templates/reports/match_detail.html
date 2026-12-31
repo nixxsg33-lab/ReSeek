@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+{% block title %}{{ your_report.item_name }} match · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell match-detail-shell">
+  <a class="back-link" href="{% url 'matches' %}">← Back to matches</a>
+  <header class="page-heading match-detail-heading">
+    <span class="eyebrow">POSSIBLE CONNECTION</span>
+    <h1>{{ your_report.item_name }} match</h1>
+  </header>
+
+  <div class="match-report-pair">
+    <article class="content-panel match-report-box">
+      <h2>Your report</h2>
+      <dl class="match-report-fields">
+        <div><dt>Item</dt><dd>{{ your_report.item_name }}</dd></div>
+        <div><dt>Item type</dt><dd>{{ your_report.item_type }}</dd></div>
+        <div>
+          <dt>Location</dt>
+          <dd>{% if your_report.area %}{{ your_report.area }}{% elif your_report.city %}{{ your_report.city }}{% else %}Not provided{% endif %}{% if your_report.district %}, {{ your_report.district }}{% endif %}</dd>
+        </div>
+        <div>
+          <dt>Date</dt>
+          <dd>{% if your_report.event_date %}{{ your_report.event_date|date:"j M Y" }}{% if your_report.event_time %} at {{ your_report.event_time|time:"H:i" }}{% endif %}{% if your_report.date_is_approximate %} (approximate){% endif %}{% else %}Not provided{% endif %}</dd>
+        </div>
+        <div><dt>Reported on</dt><dd>{{ your_report.created_at|date:"j M Y" }}</dd></div>
+      </dl>
+    </article>
+    <article class="content-panel match-report-box">
+      <h2>Their report</h2>
+      <dl class="match-report-fields">
+        <div><dt>Item</dt><dd>{{ their_report.item_name }}</dd></div>
+        <div><dt>Item type</dt><dd>{{ their_report.item_type }}</dd></div>
+        <div>
+          <dt>Location</dt>
+          <dd>{% if their_report.area %}{{ their_report.area }}{% elif their_report.city %}{{ their_report.city }}{% else %}Not provided{% endif %}{% if their_report.district %}, {{ their_report.district }}{% endif %}</dd>
+        </div>
+        <div>
+          <dt>Date</dt>
+          <dd>{% if their_report.event_date %}{{ their_report.event_date|date:"j M Y" }}{% if their_report.event_time %} at {{ their_report.event_time|time:"H:i" }}{% endif %}{% if their_report.date_is_approximate %} (approximate){% endif %}{% else %}Not provided{% endif %}</dd>
+        </div>
+        <div><dt>Reported on</dt><dd>{{ their_report.created_at|date:"j M Y" }}</dd></div>
+      </dl>
+    </article>
+  </div>
+
+  <div class="match-detail-chat-action">
+    <a class="btn btn-primary" href="{% url 'conversation' match.pk %}">Open chat</a>
+  </div>
+
+  <section class="return-completion match-return-completion" aria-live="polite">
+    {% if both_completed %}
+      <p><strong>Item returned</strong></p>
+    {% elif completion_saved %}
+      <p>Waiting for the other user</p>
+    {% elif chat_acknowledged %}
+      <form method="post" action="{% url 'complete_return' match.pk %}">
+        {% csrf_token %}
+        <button class="btn btn-primary" type="submit">Return completed</button>
+      </form>
+    {% else %}
+      <p>Open the chat and complete its safety check before confirming the return.</p>
+    {% endif %}
+  </section>
+</section>
+{% endblock %}

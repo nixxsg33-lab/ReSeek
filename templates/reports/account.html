@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+{% block title %}Account settings · ReSeek{% endblock %}
+{% block content %}
+<section class="page-shell narrow account-shell">
+  <a class="back-link" href="{% url 'dashboard' %}">← Back to dashboard</a>
+  <header class="page-heading">
+    <span class="eyebrow">YOUR ACCOUNT</span>
+    <h1>Account settings</h1>
+    <p>Update your sign-in details and keep your account secure.</p>
+  </header>
+
+  <section class="form-card account-card">
+    <h2>Profile details</h2>
+    <p class="muted">Your current password is needed to change your username or email.</p>
+    <form method="post" action="{% url 'account_settings' %}" class="site-form">
+      {% csrf_token %}
+      <input type="hidden" name="action" value="profile">
+      {% if profile_form.non_field_errors %}<div class="form-error">{{ profile_form.non_field_errors }}</div>{% endif %}
+      {% for field in profile_form %}
+        <div class="field">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% if field.help_text %}<small class="help-text">{{ field.help_text }}</small>{% endif %}
+          {% for error in field.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+        </div>
+      {% endfor %}
+      <button class="btn btn-primary" type="submit">Save profile</button>
+    </form>
+  </section>
+
+  <section class="form-card account-card">
+    <h2>Change password</h2>
+    <p class="muted">You will stay signed in after changing your password.</p>
+    <form method="post" action="{% url 'account_settings' %}" class="site-form">
+      {% csrf_token %}
+      <input type="hidden" name="action" value="password">
+      {% if password_form.non_field_errors %}<div class="form-error">{{ password_form.non_field_errors }}</div>{% endif %}
+      {% for field in password_form %}
+        <div class="field">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {% if field.help_text %}<small class="help-text">{{ field.help_text|safe }}</small>{% endif %}
+          {% for error in field.errors %}<small class="field-error">{{ error }}</small>{% endfor %}
+        </div>
+      {% endfor %}
+      <button class="btn btn-primary" type="submit">Change password</button>
+    </form>
+  </section>
+
+  <section class="form-card account-card">
+    <h2>Deactivate account</h2>
+    <p class="muted">You will be signed out and your open reports will be closed. Sign in again at any time to restore your account and those reports.</p>
+    <form method="post" action="{% url 'deactivate_account' %}" class="site-form">
+      {% csrf_token %}
+      <div class="field">
+        <label for="deactivate_password">Enter your password to confirm</label>
+        <input id="deactivate_password" type="password" name="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn btn-danger" type="submit">Deactivate my account</button>
+    </form>
+  </section>
+</section>
+{% endblock %}
